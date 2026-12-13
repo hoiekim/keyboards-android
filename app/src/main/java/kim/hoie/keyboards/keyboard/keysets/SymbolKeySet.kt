@@ -78,10 +78,10 @@ private val pipe = SymbolKey(first = "|")
 private val tilde = SymbolKey(first = "~")
 
 val shortNumbersKeySet: List<List<Key>> = listOf(
-    listOf(dollar, n1, n2, n3, question),
-    listOf(pipe, n4, n5, n6, exclamation),
-    listOf(tilde, n7, n8, n9, at),
-    listOf(changeToSymbolsFromNumbers, changeToLastLetters, tinySpace, n0, period, enter, backSpace),
+    listOf(n1, n2, n3, dollar, question),
+    listOf(n4, n5, n6, pipe, exclamation),
+    listOf(n7, n8, n9, tilde, at),
+    listOf(changeToLastLetters, changeToSymbolsFromNumbers, n0, tinySpace, period, enter, backSpace),
 )
 
 // The number pad needs four rows, so landscape uses the same layout.
