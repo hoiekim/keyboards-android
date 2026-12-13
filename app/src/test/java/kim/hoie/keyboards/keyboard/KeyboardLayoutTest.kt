@@ -61,12 +61,13 @@ class KeyboardLayoutTest {
     @Test
     fun slicingReplacesCutKeysWithBlanks() {
         val row = shortNumbersKeySet.first()
-        val left = sliceRow(row, 0, 4)
+        // The "2" key covers columns 2 and 3, so cutting at 3 splits it.
+        val left = sliceRow(row, 0, 3)
         assertEquals(blank.id, left.last().id)
-        assertEquals(4, left.sumOf { it.span })
-        val right = sliceRow(row, 4, 8)
+        assertEquals(3, left.sumOf { it.span })
+        val right = sliceRow(row, 3, 8)
         assertEquals(blank.id, right.first().id)
-        assertEquals(4, right.sumOf { it.span })
+        assertEquals(5, right.sumOf { it.span })
     }
 
     @Test
